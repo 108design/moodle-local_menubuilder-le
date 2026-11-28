@@ -1,14 +1,14 @@
 <?php
 // This file is part of Moodle - https://moodle.org/
 /**
- * lang/de/local_menubuilder.php
+ * lang/de_du/local_menubuilder.php
  *
  * @package local_menubuilder
  * @copyright 2026 Andreas Giesen <andreas@108design.com>
  * @license 108design source-available software license; see LICENSE.md
  */
 
-$string['managedmenuname_help'] = 'Wähle einen Namen, unter dem du das Menü in der Liste und in der Menüblockauswahl wiederfinden.';
+$string['managedmenuname_help'] = 'Wähle einen Namen, unter dem du das Menü in der Liste und in der Menüblockauswahl wiederfindest.';
 $string['managedmenudeleteconfirm'] = '„{$a}“ löschen? Prüfe vorher deine Inhalte auf Shortcodes: Die Nutzungsliste durchsucht nicht alle Moodle-Texte. Shortcodes eines gelöschten Menüs bleiben leer.';
 $string['managedmenudeleteused'] = 'Entferne vor dem Löschen die Hauptnavigationszuweisung und die konfigurierten Menüblöcke. Shortcodes in Moodle-Texten musst du gesondert prüfen.';
 $string['managedmenuversionconflict'] = 'Jemand hat das Menü nach dem Öffnen gespeichert. Deine Änderungen wurden nicht gespeichert. Kopiere dein JSON vor dem Neuladen, prüfe den aktuellen Stand und übertrage deine Änderungen erneut.';
@@ -19,7 +19,7 @@ $string['menujsoninvalid'] = 'Prüfe das Menü-JSON: {$a}';
 $string['pagehelp_menubasics_help'] = 'Lege zentrale Definitionen an, bearbeite und dupliziere sie. Speichern wirkt an jeder Verwendungsstelle.';
 $string['pagehelp_menubasics_article'] = '<p>Mit <strong>Menü anlegen</strong> erfasst du Name, Beschreibung und JSON-Definition. Speichern wirkt an allen Ausgabestellen. <strong>Duplizieren</strong> erzeugt einen neuen Schlüssel und lässt die Kopie ohne Hauptnavigationszuweisung.</p><p>Der Schlüssel identifiziert das Menü in Blöcken und Shortcodes. Er bleibt beim Umbenennen und Bearbeiten erhalten. Ein veraltetes Formular kann keinen neueren Stand überschreiben. Kopiere dein JSON vor dem Neuladen, um einen Schreibkonflikt aufzulösen.</p>';
 $string['pagehelp_menujson_help'] = 'Verwende das kanonische Schema, stabile Eintrags-IDs und die Tiefen 0 bis 2. Im Hilfepanel findest du ein vollständiges Beispiel.';
-$string['pagehelp_menujson_article'] = '<p>Der JSON-Editor hebt die Syntax hervor und zeigt Fehlerstellen. Wähle in der lesenden Strukturvorschau einen Eintrag, um dessen JSON einzeln zu bearbeiten. Eintrag-JSON ins Formular übernehmen aktualisiert das Gesamtdokument im Formular; Änderungen speichern speichert das Menü. Gültige offene Eintragsänderungen werden beim Speichern mit übernommen. Eintragsänderungen verwerfen stellt den Eintrag aus dem Gesamtdokument wieder her. Beschriftungen, source.url, icon und visibility bearbeitest du im JSON; IDs bleiben stabil. Einträge ergänzen, entfernen oder sortieren du im vollständigen JSON-Dokument.</p><p>Kopiere das Beispiel in <strong>Menü-JSON</strong> und passe Beschriftungen und Links an. Das Dokument enthält eine <code>items</code>-Liste mit bis zu 100 Einträgen. Jede ID muss eindeutig sein und aus 8 bis 64 Buchstaben, Ziffern, Unterstrichen oder Bindestrichen bestehen. Behalte IDs beim Bearbeiten bei. Die Tiefe beginnt bei 0 und darf jeweils nur um eine Ebene bis höchstens 2 steigen.</p><pre>{
+$string['pagehelp_menujson_article'] = '<p>Der JSON-Editor hebt die Syntax hervor und zeigt Fehlerstellen. Wähle in der lesenden Strukturvorschau einen Eintrag, um dessen JSON einzeln zu bearbeiten. Eintrag-JSON ins Formular übernehmen aktualisiert das Gesamtdokument im Formular; Änderungen speichern speichert das Menü. Gültige offene Eintragsänderungen werden beim Speichern mit übernommen. Eintragsänderungen verwerfen stellt den Eintrag aus dem Gesamtdokument wieder her. Beschriftungen, source.url, icon und visibility bearbeitest du im JSON; IDs bleiben stabil. Einträge ergänzt, entfernst oder sortierst du im vollständigen JSON-Dokument.</p><p>Kopiere das Beispiel in <strong>Menü-JSON</strong> und passe Beschriftungen und Links an. Das Dokument enthält eine <code>items</code>-Liste mit bis zu 100 Einträgen. Jede ID muss eindeutig sein und aus 8 bis 64 Buchstaben, Ziffern, Unterstrichen oder Bindestrichen bestehen. Behalte IDs beim Bearbeiten bei. Die Tiefe beginnt bei 0 und darf jeweils nur um eine Ebene bis höchstens 2 steigen.</p><pre>{
   "schema": "108design-menubuilder/menu/1",
   "kind": "menu",
   "items": [
