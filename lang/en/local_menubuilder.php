@@ -7,7 +7,6 @@
  * @copyright 2026 Andreas Giesen <andreas@108design.com>
  * @license 108design source-available software license; see LICENSE.md
  */
-
 $string['pluginname'] = 'Menu Builder';
 $string['managedmenus'] = 'Menus';
 $string['managedmenuname'] = 'Name';
@@ -21,10 +20,10 @@ $string['managedmenucopyname'] = 'Copy of {$a}';
 $string['managedmenuduplicated'] = 'The menu has been duplicated with a new key. It is not assigned to the main navigation.';
 $string['managedmenudelete'] = 'Delete menu';
 $string['managedmenudeleteconfirm'] = 'Delete “{$a}”? Check your content for shortcodes first: the usage list does not search all Moodle texts. Shortcodes referring to a deleted menu render empty.';
-$string['managedmenudeleteused'] = 'Remove the main navigation assignment and configured menu blocks before deleting this menu. Shortcodes in Moodle texts require a separate check.';
+$string['managedmenudeleteused'] = 'This menu is still in use. Remove its assignments and references before deleting it. Also check for shortcodes in Moodle text.';
 $string['managedmenudeleted'] = 'The menu has been deleted.';
 $string['managedmenutopnav'] = 'Add to main navigation';
-$string['managedmenuversionconflict'] = 'Someone saved this menu after you opened it. Your changes were not saved. Copy your JSON before reloading, review the current version and apply your changes again.';
+$string['managedmenuversionconflict'] = 'This menu has changed since you opened it. Your changes were not saved. Copy any input you need before reloading. Then review the current version and reapply your changes.';
 $string['managedmenusintro'] = 'Create a central menu and reuse it in the main navigation, menu blocks and Moodle content.';
 $string['managedmenuusageprimary'] = 'Main navigation (active)';
 $string['managedmenuusageblockinstance'] = 'Menu block #{$a}';
@@ -37,7 +36,7 @@ $string['menusourcecentralgroup'] = 'Central menus';
 $string['menujson'] = 'Menu JSON';
 $string['menujsoninvalid'] = 'Check the menu JSON: {$a}';
 $string['menusubmenutoggle'] = 'Open submenu: {$a}';
-$string['moduleinactive'] = 'Menu management belongs to another host or needs ownership reconciliation. Existing ownership has been preserved.';
+$string['moduleinactive'] = 'Menu management is inactive here. Check which plugin is responsible for menu management.';
 $string['privacy'] = 'Privacy';
 $string['privacy:metadata'] = 'Menu definitions and placements retain the identifiers of administrators who created or last changed them. Definitions can contain role shortnames and system cohort references.';
 $string['menubuilder:manage'] = 'Manage central menus';

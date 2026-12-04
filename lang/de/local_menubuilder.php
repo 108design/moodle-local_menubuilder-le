@@ -7,7 +7,6 @@
  * @copyright 2026 Andreas Giesen <andreas@108design.com>
  * @license 108design source-available software license; see LICENSE.md
  */
-
 $string['pluginname'] = 'Menu Builder';
 $string['managedmenus'] = 'Menüs';
 $string['managedmenuname'] = 'Name';
@@ -21,10 +20,10 @@ $string['managedmenucopyname'] = 'Kopie von {$a}';
 $string['managedmenuduplicated'] = 'Das Menü wurde mit einem neuen Schlüssel dupliziert. Es ist nicht der Hauptnavigation zugewiesen.';
 $string['managedmenudelete'] = 'Menü löschen';
 $string['managedmenudeleteconfirm'] = '„{$a}“ löschen? Prüfen Sie vorher Ihre Inhalte auf Shortcodes: Die Nutzungsliste durchsucht nicht alle Moodle-Texte. Shortcodes eines gelöschten Menüs bleiben leer.';
-$string['managedmenudeleteused'] = 'Entfernen Sie vor dem Löschen die Hauptnavigationszuweisung und die konfigurierten Menüblöcke. Shortcodes in Moodle-Texten müssen Sie gesondert prüfen.';
+$string['managedmenudeleteused'] = 'Dieses Menü wird noch verwendet. Entfernen Sie vor dem Löschen seine Zuweisungen und Einbindungen. Prüfen Sie auch Shortcodes in Moodle-Texten.';
 $string['managedmenudeleted'] = 'Das Menü wurde gelöscht.';
 $string['managedmenutopnav'] = 'Hauptnavigation ergänzen';
-$string['managedmenuversionconflict'] = 'Jemand hat das Menü nach dem Öffnen gespeichert. Ihre Änderungen wurden nicht gespeichert. Kopieren Sie Ihr JSON vor dem Neuladen, prüfen Sie den aktuellen Stand und übertragen Sie Ihre Änderungen erneut.';
+$string['managedmenuversionconflict'] = 'Das Menü wurde inzwischen geändert. Ihre Änderungen wurden nicht gespeichert. Kopieren Sie noch benötigte Eingaben vor dem Neuladen. Prüfen Sie anschließend den aktuellen Stand und übernehmen Sie Ihre Änderungen erneut.';
 $string['managedmenusintro'] = 'Legen Sie ein zentrales Menü an und verwenden Sie es in der Hauptnavigation, in Menüblöcken und in Moodle-Inhalten.';
 $string['managedmenuusageprimary'] = 'Hauptnavigation (aktiv)';
 $string['managedmenuusageblockinstance'] = 'Menüblock #{$a}';
@@ -37,7 +36,7 @@ $string['menusourcecentralgroup'] = 'Zentrale Menüs';
 $string['menujson'] = 'Menü-JSON';
 $string['menujsoninvalid'] = 'Prüfen Sie das Menü-JSON: {$a}';
 $string['menusubmenutoggle'] = 'Untermenü öffnen: {$a}';
-$string['moduleinactive'] = 'Die Menüverwaltung gehört einem anderen Host oder benötigt einen Abgleich der Eigentümerschaft. Die vorhandene Zuordnung wurde beibehalten.';
+$string['moduleinactive'] = 'Die Menüverwaltung ist hier nicht aktiv. Prüfen Sie, welches Plugin für die Menüverwaltung zuständig ist.';
 $string['privacy'] = 'Datenschutz';
 $string['privacy:metadata'] = 'Menüdefinitionen und Platzierungen speichern die Kennungen der anlegenden und zuletzt bearbeitenden Administrator/innen. Definitionen können Rollen-Kurznamen und Verweise auf globale Gruppen im Systemkontext enthalten.';
 $string['menubuilder:manage'] = 'Zentrale Menüs verwalten';

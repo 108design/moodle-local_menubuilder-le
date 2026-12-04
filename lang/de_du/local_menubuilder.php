@@ -7,11 +7,10 @@
  * @copyright 2026 Andreas Giesen <andreas@108design.com>
  * @license 108design source-available software license; see LICENSE.md
  */
-
 $string['managedmenuname_help'] = 'Wähle einen Namen, unter dem du das Menü in der Liste und in der Menüblockauswahl wiederfindest.';
 $string['managedmenudeleteconfirm'] = '„{$a}“ löschen? Prüfe vorher deine Inhalte auf Shortcodes: Die Nutzungsliste durchsucht nicht alle Moodle-Texte. Shortcodes eines gelöschten Menüs bleiben leer.';
-$string['managedmenudeleteused'] = 'Entferne vor dem Löschen die Hauptnavigationszuweisung und die konfigurierten Menüblöcke. Shortcodes in Moodle-Texten musst du gesondert prüfen.';
-$string['managedmenuversionconflict'] = 'Jemand hat das Menü nach dem Öffnen gespeichert. Deine Änderungen wurden nicht gespeichert. Kopiere dein JSON vor dem Neuladen, prüfe den aktuellen Stand und übertrage deine Änderungen erneut.';
+$string['managedmenudeleteused'] = 'Dieses Menü wird noch verwendet. Entferne vor dem Löschen seine Zuweisungen und Einbindungen. Prüfe auch Shortcodes in Moodle-Texten.';
+$string['managedmenuversionconflict'] = 'Das Menü wurde inzwischen geändert. Deine Änderungen wurden nicht gespeichert. Kopiere noch benötigte Eingaben vor dem Neuladen. Prüfe anschließend den aktuellen Stand und übernimm deine Änderungen erneut.';
 $string['managedmenusintro'] = 'Lege ein zentrales Menü an und verwende es in der Hauptnavigation, in Menüblöcken und in Moodle-Inhalten.';
 $string['menunoknownusage'] = 'Keine Hauptnavigationszuweisung und kein konfigurierter Menüblock gefunden. Prüfe Text-Shortcodes gesondert.';
 $string['menublockuse'] = 'Wähle dieses Menü in einem Frontpage-Menüblock oder kopiere seinen Shortcode in Inhalte, für die der Menü-Builder-Shortcode-Filter aktiviert ist.';
@@ -71,3 +70,4 @@ $string['jsoneditorinvalid'] = 'Die Vorschau benötigt ein JSON-Objekt mit einer
 $string['jsoneditorconflict'] = 'Das vollständige JSON wurde während dieser Eintragsbearbeitung geändert. Dein Text bleibt erhalten. Kopiere ihn, bevor du zum vollständigen JSON zurückkehrst.';
 $string['jsoneditorentryinvalid'] = 'Gib für diesen Eintrag ein gültiges JSON-Objekt ein.';
 $string['updateinfo_choice'] = 'Kontrolliere vor dem Fortfahren die Paketquelle und Moodles Prüfergebnisse. Mit „{$a}“ unten kannst du abbrechen.';
+$string['moduleinactive'] = 'Die Menüverwaltung ist hier nicht aktiv. Prüfe, welches Plugin für die Menüverwaltung zuständig ist.';
